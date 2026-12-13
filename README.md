@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (2181 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (2182 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-691a7/
 
@@ -883,6 +883,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Arriendo en Jamundi (Colombia) por estrato: el m² va de $ 31.423 (estrato 2) a $ 37.600 (estrato 4) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/precio-por-estrato-arriendo-jamundi-colombia.html) | <https://www.aptologia.com/estudios/precio-por-estrato-arriendo-jamundi-colombia> |
 | [Arriendo en Jamundi (Colombia): con parqueadero el m² cuesta 6,5 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/prima-parqueadero-arriendo-jamundi-colombia.html) | <https://www.aptologia.com/estudios/prima-parqueadero-arriendo-jamundi-colombia> |
 | [Arriendo en Jardin-i, Pereira (Colombia): con parqueadero el m² cuesta 6,1 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/prima-parqueadero-arriendo-jardin-i-pereira-colombia.html) | <https://www.aptologia.com/estudios/prima-parqueadero-arriendo-jardin-i-pereira-colombia> |
+| [Arriendo en Jardines-de-coaviconsa, Bucaramanga (Colombia): con parqueadero el m² cuesta 6,0 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/prima-parqueadero-arriendo-jardines-de-coaviconsa-bucaramanga-colombia.html) | <https://www.aptologia.com/estudios/prima-parqueadero-arriendo-jardines-de-coaviconsa-bucaramanga-colombia> |
 | [Arriendo en Javeriana, Bogotá (Colombia): precio mediano $ 2.512.500 al mes y $ 36.853 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/indice-precios-arriendo-javeriana-bogota-colombia.html) | <https://www.aptologia.com/estudios/indice-precios-arriendo-javeriana-bogota-colombia> |
 | [Arriendo en Jazmin, Bogotá (Colombia): la administración suma $ 205.000 al mes, el 9,3 % del arriendo (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/costo-administracion-arriendo-jazmin-bogota-colombia.html) | <https://www.aptologia.com/estudios/costo-administracion-arriendo-jazmin-bogota-colombia> |
 | [Arriendo en Jordan, Ibagué (Colombia) por número de habitaciones: de $ 982.500 (estudio o 1 habitación) a $ 2.860.000 (4 o más habitaciones) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-691a7/precio-por-habitaciones-arriendo-jordan-ibague-colombia.html) | <https://www.aptologia.com/estudios/precio-por-habitaciones-arriendo-jordan-ibague-colombia> |
